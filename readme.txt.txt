@@ -7,3 +7,5 @@ Here is the another part of the world!
 Today is the best day!
 
 I'm happy
+
+Super Today!
