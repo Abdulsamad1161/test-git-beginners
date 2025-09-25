@@ -9,3 +9,7 @@ Today is the best day!
 I'm happy
 
 Super Today!
+
+Features:
+
+I have a new featured that will be used further in the application
